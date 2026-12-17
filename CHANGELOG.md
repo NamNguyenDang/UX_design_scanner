@@ -1,5 +1,9 @@
 # Change log
 
+## PR_2_2026-12-17 — employer-first internship scan
+
+Logged 51 career routes and route attempts, reviewed 13 records and shortlisted six conditional internships. Added Above Agency and rechecked five prior leads. Saved the unfinished employer queue and deferred the dedicated board pass. Updated the working CV drafts within v1.1. The source archive was preserved.
+
 ## Internship/fresher workflow and company directory — 2026-11-22
 
 Narrowed future scans to internships and fresher roles only; company career pages must precede job boards. Expanded the master directory from 175 to 200 names, added a 33-employer Skåne subset with official location evidence, and recorded career-route verification limits in a CSV registry. Added workflow.md with a Mermaid block diagram and ten numbered steps. Updated the live weekly task prompt without changing its schedule. v1.0 remains untouched; v1.1 continues in place. Historical scan reports retain their original scope.

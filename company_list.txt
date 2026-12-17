@@ -9,10 +9,12 @@ Airalo
 Airbnb
 Alectiv
 Aleido
+Alfa Laval
 Aline - Learn Better
 Animals AI
 Ants
 Appsfactory
+ASSA ABLOY
 Avanza
 Avaron AB
 Avensia
@@ -23,6 +25,7 @@ Birger AB
 BJAK
 Block Zero
 Boozt
+Boplats Syd
 Camunda
 Canonical
 Cascination
@@ -40,8 +43,10 @@ Digmi Sweden
 Done
 Duni Group
 Electrolux
+Element Logic
 Eletive
 Embark Studios
+Ericsson
 Etraveli Group
 Experis
 F I X A T E
@@ -50,9 +55,9 @@ Fieldly
 Fishbrain
 Fluxon
 Flying Bisons
-Försäkringskassan
 Friday
 Fundamental
+Försäkringskassan
 Gaddr
 Game Boost - Leveling Up Game Production Everywhere
 Gameloft
@@ -68,6 +73,7 @@ Hemkodat
 Hey Sid
 HighLevel
 Hilo by Aktiia
+HiQ
 Huawei Sweden R&D
 Icy Studios
 IKEA
@@ -110,6 +116,7 @@ n8n
 NEC Software Solutions
 Neko Health
 Neo4j
+Nexer
 NineTwoThree AI Studio
 NMS Research Center Sweden AB
 Nord Security
@@ -122,7 +129,6 @@ nyra health
 Oh So
 OLX
 Ommej
-Öresundskraft
 Paradox Interactive
 Paraglide
 Pedago Labs
@@ -153,7 +159,9 @@ SITA.dev
 SkyCell
 Snowprint Studios
 Softhouse
+Solvigo
 Soop System
+Sopra Steria
 Soros Consulting AB
 Specialpedagogiska skolmyndigheten
 Spiideo
@@ -175,6 +183,7 @@ TaxiCaller
 Telavox
 Terra
 Tether
+Tetra Pak
 Tieto
 Tiugo Technologies
 TomTom
@@ -187,6 +196,7 @@ Ubisoft
 ustwo
 Uvation
 Valis
+Verisure
 Visionera Aktiebolag
 Visslan
 VoiceDiagnostic
@@ -198,3 +208,4 @@ Web Manuals
 Wellio
 Whippy
 XR Solutions
+Öresundskraft
