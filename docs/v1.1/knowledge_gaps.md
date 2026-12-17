@@ -1,6 +1,12 @@
-# Role-specific knowledge and evidence gaps
+# Knowledge and portfolio evidence gaps
 
-Version 1.1 | 2026-11-22. Exactly three main bullets per role. These are proposed learning/evidence actions, not claims of inability. Eligibility checks are separate in the workbook.
+Updated 2026-12-17. Each section contains three improvement points. Missing documented evidence does not establish a lack of ability.
+
+## Above Agency
+
+- Research evidence: show one interview or observation, the insight it produced and the resulting design decision.
+- Physical–digital interaction: document what the Arduino prototype did and which design question it helped answer.
+- AI interaction: prepare a clearly labelled concept showing how a user could review or correct an AI action.
 
 ## Gaddr
 

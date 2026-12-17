@@ -1,11 +1,14 @@
 Above Agency
+Alfa Laval
 Avensia
 Axis
 Bim.com
 Block Zero
 Boozt
+Boplats Syd
 Consafe Logistics
 Duni Group
+Element Logic
 Eletive
 Fieldly
 GetAccept AB
@@ -14,9 +17,9 @@ Hemkodat
 IKEA
 Inriver
 KAN
+Kjell & Company
 Lime Technologies
 Malmö stad
-Öresundskraft
 Paraglide
 PinMeTo
 Position Green
@@ -31,3 +34,4 @@ Ubisoft
 ustwo
 Voyado
 Web Manuals
+Öresundskraft
